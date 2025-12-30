@@ -1,0 +1,13 @@
+echo "# Pc" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/Cristia41/Pc.git
+ git push -u origin mainREADME.mdhttps://github.com/Cristia41/Pc.gitecho "# Pc" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/Cristia41/Pc.git
+ git push -u origin main
